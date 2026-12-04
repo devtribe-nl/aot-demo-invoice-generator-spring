@@ -10,7 +10,7 @@
     </parent>
     <groupId>nl.devtribe</groupId>
     <artifactId>aot-demo-invoice-generator-spring</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+    <version>1.0.0</version>
     <name>aot-demo-invoice-generator-spring</name>
     <description>aot-demo-invoice-generator-spring</description>
     <url/>
@@ -75,7 +75,7 @@
                 <artifactId>spring-boot-maven-plugin</artifactId>
                 <configuration>
                     <image>
-                        <name>devtribe.internal/${project.name}:${project.version}</name>
+                        <name>devtribe.internal/devtribe/${project.name}:${project.version}</name>
                     </image>
                 </configuration>
             </plugin>

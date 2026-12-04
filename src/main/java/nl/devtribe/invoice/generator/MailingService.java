@@ -28,7 +28,7 @@ public class MailingService {
         Message message = MessageBuilder
                 .withBody(renderedMail.getBytes(StandardCharsets.UTF_8))
                 .setContentType("application/html")
-                .setHeader("message.id", input.id().toString())
+                .setHeader("invoice.id",input.id().toString())
                 .setHeader("recipient.name", input.fullName())
                 .setHeader("recipient.email", input.emailAddress())
                 .build();
