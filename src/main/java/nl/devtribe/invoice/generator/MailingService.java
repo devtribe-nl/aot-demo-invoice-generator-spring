@@ -21,7 +21,7 @@ public class MailingService {
         this.rabbitTemplate = rabbitTemplate;
     }
 
-    @RabbitListener(queues = "invoice-out-spring")
+    @RabbitListener(queues = "invoice-spring")
     public void listen(InvoiceMessage input) throws TemplateException, IOException {
         String renderedMail = mailGenerator.render(input);
 
