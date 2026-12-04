@@ -76,6 +76,9 @@
                 <configuration>
                     <image>
                         <name>devtribe.internal/devtribe/${project.name}:${project.version}</name>
+                        <env>
+                            <BP_OCI_SOURCE>https://github.com/devtribe-nl/aot-demo-invoice-generator-spring</BP_OCI_SOURCE>
+                        </env>
                     </image>
                 </configuration>
             </plugin>
